@@ -9,7 +9,3 @@
 - [原点工具箱](https://yuandian-ovo.ccwu.cc/) — 浏览器里直接用的几何助手、在线编译等小工具
 
 博客：[yuandian-ovo.ccwu.cc](https://yuandian-ovo.ccwu.cc/)
-
-## 支持
-
-如果这些项目对你有帮助，可以到 [爱发电](https://afdian.com/a/yuandian) 支持我。赞助完全自愿，不影响任何工具的使用。
